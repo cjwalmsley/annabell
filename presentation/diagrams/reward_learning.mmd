@@ -1,0 +1,11 @@
+flowchart LR
+  subgraph EXP["Exploration: at every step t"]
+    direction TB
+    s["state S_t"] --> act["action a_t<br/>(random N1, N2)"] --> mem["StActMem[StActI = t] ← (S_t, a_t)<br/>(DHL on output links)"]
+  end
+  subgraph R["Reward mode: replay the episode K = 5 times"]
+    direction TB
+    r1["RETR_ST_A<br/>StActMem forces (S_t, a_t) back into STM"] --> r2["RWD_ST_A<br/>New-WTA picks an unused ElActfSt neuron i"]
+    r2 --> r3["inputs: w_imj = +W_m if s_mj = 1, else −W_m<br/>outputs: w_li = +1 for l = a_t, else −1"]
+  end
+  EXP -- "tutor types .rw" --> R

@@ -1,0 +1,108 @@
+Threads max number: 22
+Free parameters:
+seed: 12345
+CW_W: 1
+InPhB_W: 3
+WkPhB_W: 1
+WkEqWG_W: 3
+WkEqGoalWG_W: 5
+GoalPhEqGoalWG_W: 1
+OutPhB_W: 1
+MaxDynamicBias_W: 500
+Enter command: .logfile log.txt
+.monitor display mode_change on
+Monitor: 
+.monitor display Header acquire on
+Monitor: 
+.monitor display InPhB acquire on
+Monitor: 
+.monitor display PhI acquire on
+Monitor: 
+.monitor display AcqAct acquire on
+Monitor: 
+.monitor display ElAct acquire on
+Monitor: 
+.monitor display Header associate on
+Monitor: 
+.monitor display InPhB associate on
+Monitor: 
+.monitor display WkPhB associate on
+Monitor: 
+.monitor display WGB associate on
+Monitor: 
+.monitor display PhI associate on
+Monitor: 
+.monitor display WGI associate on
+Monitor: 
+.monitor display AcqAct associate on
+Monitor: 
+.monitor display ElAct associate on
+Monitor: 
+.monitor display Header explore on
+Monitor: 
+.monitor display InPhB explore on
+Monitor: 
+.monitor display WkPhB explore on
+Monitor: 
+.monitor display WGB explore on
+Monitor: 
+.monitor display OutPhB explore on
+Monitor: 
+.monitor display ElAct explore on
+Monitor: 
+.monitor display Header reward on
+Monitor: 
+.monitor display InPhB reward on
+Monitor: 
+.monitor display WkPhB reward on
+Monitor: 
+.monitor display WGB reward on
+Monitor: 
+.monitor display OutPhB reward on
+Monitor: 
+.monitor display StActI reward on
+Monitor: 
+.monitor display ElAct reward on
+Monitor: 
+.monitor display Header exploit on
+Monitor: 
+.monitor display InPhB exploit on
+Monitor: 
+.monitor display WkPhB exploit on
+Monitor: 
+.monitor display WGB exploit on
+Monitor: 
+.monitor display OutPhB exploit on
+Monitor: 
+.monitor display ElAct exploit on
+Monitor: 
+.monitor console off
+Monitor: 
+the turtle is a reptile
+the eagle is a bird
+the dog is a mammal
+the shark is a fish
+fish -es live in the water
+reptile -s have cold blood
+the turtle is slow
+tell me a mammal
+.wg mammal
+.ph the dog is a mammal
+.wg dog
+.rw
+tell me a reptile
+.xr
+ -> turtle
+.
+turtle
+tell me a bird
+.xr
+ -> eagle
+.
+eagle
+tell me a fish
+.xr
+ -> shark
+.
+shark
+Enter command: 

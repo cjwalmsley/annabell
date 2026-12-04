@@ -1,0 +1,13 @@
+flowchart LR
+  STM["Short-term memory<br/>(internal state:<br/>phrase buffers, word group,<br/>comparison bits, goal stack)"]
+  SA["State-action association<br/>ElActfSt<br/>120k neurons, k-WTA (K=5)"]
+  ACT["Mental-action neurons<br/>ElAct (1-WTA)"]
+  GK["Gatekeeper neurons<br/>ActFlags (fixed ±1 weights)"]
+  LTM["Long-term memory<br/>phrases + word-group→phrase"]
+  STM -- "learnable (DHL)" --> SA
+  SA -- "learnable (DHL)" --> ACT
+  ACT -- "fixed" --> GK
+  GK -- "open / close gates" --> STM
+  STM <--> LTM
+  RW["Reward system<br/>state-action memory"] -. "replay + Hebbian update" .-> SA
+  STM -. "record (state, action)" .-> RW

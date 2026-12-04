@@ -1,0 +1,12 @@
+flowchart LR
+  GETW(("GET_W<br/>action neuron")) -- "+1" --> GF(("GetFlag"))
+  GETW -- "+1" --> WGF(("WGFlag"))
+  GETW -- "+1" --> NWGI(("NextWGIFlag"))
+  GETW -- "+1" --> CPHI(("CurrPhIFlag"))
+  CW["CW: current word<br/>(one-hot, 1000 neurons)"] -- "SC, w=1" --> WGCW["WGCW<br/>bias −1.5<br/>(AND gate)"]
+  GF -- "FC, w=1" --> WGCW
+  WGCW -- "rows" --> WGFL["WGFL 2-D (word × index)<br/>bias −1.5 (AND)"]
+  WGI["WGI: word-group index"] -- "cols (gated by WGFlag)" --> WGFL
+  WGFL -- "SC, w=1" --> WGB["WGB: word-group buffer<br/>bias −0.5, self-loop w=1"]
+  WGB -- "self" --> WGB
+  FL(("FlushWG")) -- "−10^20" --> WGB

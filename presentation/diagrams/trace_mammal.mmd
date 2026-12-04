@@ -1,0 +1,14 @@
+flowchart TB
+  subgraph P1["1 · focus on the key word"]
+    direction LR
+    a1["W_FROM_IN<br/>WkPhB ← 'tell me a mammal'"] --> a2["W_FROM_WK<br/>PhI ← 0"] --> a3["NEXT_W ×4<br/>CW = 'mammal'"] --> a4["FLUSH_WG"] --> a5["GET_W, NEXT_W<br/>WGB = 'mammal'"]
+  end
+  subgraph P2["2 · use it as a memory cue"]
+    direction LR
+    b1["RETR_AS<br/>WkPhB ← 'the dog is a mammal'"]
+  end
+  subgraph P3["3 · extract the answer and say it"]
+    direction LR
+    c1["W_FROM_WK"] --> c2["NEXT_W ×2<br/>CW = 'dog'"] --> c3["FLUSH_WG"] --> c4["GET_W, NEXT_W<br/>WGB = 'dog'"] --> c5["FLUSH_OUT, WG_OUT<br/>OutPhB = 'dog'"] --> c6["DONE"]
+  end
+  P1 --> P2 --> P3

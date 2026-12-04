@@ -1,0 +1,54 @@
+.logfile log.txt
+.monitor display mode_change on
+.monitor display Header acquire on
+.monitor display InPhB acquire on
+.monitor display PhI acquire on
+.monitor display AcqAct acquire on
+.monitor display ElAct acquire on
+.monitor display Header associate on
+.monitor display InPhB associate on
+.monitor display WkPhB associate on
+.monitor display WGB associate on
+.monitor display PhI associate on
+.monitor display WGI associate on
+.monitor display AcqAct associate on
+.monitor display ElAct associate on
+.monitor display Header explore on
+.monitor display InPhB explore on
+.monitor display WkPhB explore on
+.monitor display WGB explore on
+.monitor display OutPhB explore on
+.monitor display ElAct explore on
+.monitor display Header reward on
+.monitor display InPhB reward on
+.monitor display WkPhB reward on
+.monitor display WGB reward on
+.monitor display OutPhB reward on
+.monitor display StActI reward on
+.monitor display ElAct reward on
+.monitor display Header exploit on
+.monitor display InPhB exploit on
+.monitor display WkPhB exploit on
+.monitor display WGB exploit on
+.monitor display OutPhB exploit on
+.monitor display ElAct exploit on
+.monitor console off
+the turtle is a reptile
+the eagle is a bird
+the dog is a mammal
+the shark is a fish
+fish -es live in the water
+reptile -s have cold blood
+the turtle is slow
+tell me a mammal
+.wg mammal
+.ph the dog is a mammal
+.wg dog
+.rw
+tell me a reptile
+.xr
+tell me a bird
+.xr
+tell me a fish
+.xr
+.q

@@ -1,0 +1,17 @@
+/* Stylesheet for handout.md -> PDF (md-to-pdf) */
+body { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10.5pt; line-height: 1.45; color: #1d2733; }
+h1 { color: #05345c; font-size: 20pt; border-bottom: 2px solid #05345c; padding-bottom: 4px; }
+h2 { color: #05345c; font-size: 14pt; margin-top: 1.4em; page-break-after: avoid; }
+h3 { color: #05345c; font-size: 11.5pt; page-break-after: avoid; }
+table { border-collapse: collapse; width: 100%; font-size: 9pt; margin: 0.6em 0; page-break-inside: avoid; }
+th { background: #05345c; color: #fff; padding: 4px 6px; text-align: left; }
+td { border-bottom: 1px solid #d5dde5; padding: 3px 6px; vertical-align: top; }
+code { background: #eef2f6; padding: 0 3px; font-size: 9pt; }
+pre { background: #f5f7f9; border: 1px solid #dde3ea; padding: 8px; font-size: 8.5pt; page-break-inside: avoid; }
+pre code { background: none; }
+blockquote { border-left: 5px solid #05345c; margin-left: 0; padding: 4px 12px; background: #f3f6fa; }
+strong { color: #8f0e15; }
+a { color: #05529a; text-decoration: none; }
+hr { border: none; border-top: 1px solid #ccd5df; margin: 1.5em 0; }
+.katex-display { margin: 0.6em 0; }
+img { max-width: 100%; display: block; margin: 0.6em auto; page-break-inside: avoid; }

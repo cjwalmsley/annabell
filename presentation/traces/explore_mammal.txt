@@ -1,0 +1,1959 @@
+   # StActI | WkPhB                        | WGB        | OutPhB   | action
+     >>> .wg mammal
+     >>> Operating mode changed to: explore
+   1        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+   2        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+   3        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+   4        | tell me a mammal             | (empty)    | (empty)  | W_FROM_IN
+   5        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+   6        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+   7        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+   8        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+   9        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  10        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  11        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  12        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  13        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  14        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+  15        | tell me a mammal             | (empty)    | (empty)  | GET_W
+  16        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  17        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  18        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  19        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  20        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  21        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+  22        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  23        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+  24        | tell me a mammal             | tell       | (empty)  | GET_W
+  25        | tell me a mammal             | tell       | (empty)  | NEXT_W
+  26        | tell me a mammal             | tell me    | (empty)  | GET_W
+  27        | tell me a mammal             | tell me    | (empty)  | NEXT_W
+  28        | tell me a mammal             | tell me a  | (empty)  | GET_W
+  29        | tell me a mammal             | tell me a  | (empty)  | NEXT_W
+  30        | tell me a mammal             | tell me a mammal | (empty)  | GET_W
+  31        | tell me a mammal             | tell me a mammal | (empty)  | NEXT_W
+  32        | tell me a mammal             | tell me a mammal | (empty)  | NULL_ACT
+  33        | tell me a mammal             | tell me a mammal | (empty)  | NULL_ACT
+  34        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  35        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  36        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+  37        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  38        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  39        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  40        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  41        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  42        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  43        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  44        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+  45        | tell me a mammal             | (empty)    | (empty)  | GET_W
+  46        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  47        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  48        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  49        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  50        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  51        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+  52        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  53        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  54        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  55        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  56        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  57        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  58        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  59        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  60        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  61        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+  62        | tell me a mammal             | (empty)    | (empty)  | GET_W
+  63        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  64        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  65        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  66        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  67        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  68        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+  69        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  70        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  71        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  72        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  73        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  74        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+  75        | tell me a mammal             | (empty)    | (empty)  | GET_W
+  76        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  77        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  78        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  79        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  80        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  81        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+  82        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  83        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  84        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  85        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  86        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  87        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  88        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  89        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  90        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  91        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  92        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+  93        | tell me a mammal             | (empty)    | (empty)  | GET_W
+  94        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+  95        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  96        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  97        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  98        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  99        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 100        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 101        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 102        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 103        | tell me a mammal             | me         | (empty)  | GET_W
+ 104        | tell me a mammal             | me         | (empty)  | NEXT_W
+ 105        | tell me a mammal             | me a       | (empty)  | GET_W
+ 106        | tell me a mammal             | me a       | (empty)  | NEXT_W
+ 107        | tell me a mammal             | me a mammal | (empty)  | GET_W
+ 108        | tell me a mammal             | me a mammal | (empty)  | NEXT_W
+ 109        | tell me a mammal             | me a mammal | (empty)  | NULL_ACT
+ 110        | tell me a mammal             | me a mammal | (empty)  | NULL_ACT
+ 111        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 112        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 113        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 114        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 115        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 116        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 117        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 118        | tell me a mammal             | a          | (empty)  | GET_W
+ 119        | tell me a mammal             | a          | (empty)  | NEXT_W
+ 120        | tell me a mammal             | a mammal   | (empty)  | GET_W
+ 121        | tell me a mammal             | a mammal   | (empty)  | NEXT_W
+ 122        | tell me a mammal             | a mammal   | (empty)  | NULL_ACT
+ 123        | tell me a mammal             | a mammal   | (empty)  | NULL_ACT
+ 124        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 125        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 126        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 127        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 128        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 129        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 130        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 131        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 132        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 133        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 134        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 135        | tell me a mammal             | (empty)    | (empty)  | GET_W
+ 136        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 137        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 138        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 139        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 140        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 141        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 142        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 143        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 144        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 145        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 146        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 147        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 148        | tell me a mammal             | (empty)    | (empty)  | GET_W
+ 149        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 150        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 151        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 152        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 153        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 154        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 155        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 156        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 157        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 158        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 159        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 160        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 161        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 162        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 163        | tell me a mammal             | (empty)    | (empty)  | GET_W
+ 164        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 165        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 166        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 167        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 168        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 169        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 170        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 171        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 172        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 173        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 174        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 175        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 176        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 177        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 178        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 179        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 180        | tell me a mammal             | (empty)    | (empty)  | GET_W
+ 181        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 182        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 183        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 184        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 185        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 186        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 187        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 188        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 189        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 190        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 191        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 192        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 193        | tell me a mammal             | (empty)    | (empty)  | GET_W
+ 194        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 195        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 196        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 197        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 198        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 199        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 200        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 201        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 202        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 203        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 204        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 205        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 206        | tell me a mammal             | (empty)    | (empty)  | GET_W
+ 207        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 208        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 209        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 210        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 211        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+ 212        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+ 213        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 214        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 215        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 216        | tell me a mammal             | (empty)    | (empty)  | NEXT_W
+ 217        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+ 218        | tell me a mammal             | mammal     | (empty)  | GET_W
+ 219        | tell me a mammal             | mammal     | (empty)  | NEXT_W
+ 220        | tell me a mammal             | mammal     | (empty)  | NULL_ACT
+     >>> .ph the dog is a mammal
+ 221        | tell me a mammal             | mammal     | (empty)  | NULL_ACT
+ 222        | tell me a mammal             | mammal     | (empty)  | NULL_ACT
+ 223        | the dog is a mammal          | mammal     | (empty)  | RETR_AS
+     >>> .wg dog
+ 224        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 225        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 226        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 227        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 228        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 229        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 230        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 231        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 232        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 233        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 234        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 235        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 236        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 237        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 238        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 239        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 240        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 241        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 242        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 243        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 244        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 245        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 246        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 247        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 248        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 249        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 250        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 251        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 252        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 253        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 254        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 255        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 256        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 257        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 258        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 259        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 260        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 261        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 262        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 263        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 264        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 265        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 266        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 267        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 268        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 269        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 270        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 271        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 272        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 273        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 274        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 275        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 276        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 277        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 278        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 279        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 280        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 281        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 282        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 283        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 284        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 285        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 286        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 287        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 288        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 289        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 290        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 291        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 292        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 293        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 294        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 295        | the dog is a mammal          | mammal     | (empty)  | GET_W
+ 296        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 297        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 298        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 299        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 300        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 301        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 302        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 303        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 304        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 305        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 306        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 307        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 308        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 309        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 310        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 311        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 312        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 313        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 314        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 315        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 316        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 317        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 318        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 319        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 320        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 321        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 322        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 323        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 324        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 325        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 326        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 327        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 328        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 329        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 330        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 331        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 332        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 333        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 334        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 335        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 336        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 337        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 338        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 339        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 340        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 341        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 342        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 343        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 344        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 345        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 346        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 347        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 348        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 349        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 350        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 351        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 352        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 353        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 354        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 355        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 356        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 357        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 358        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 359        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 360        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 361        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 362        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 363        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 364        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 365        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 366        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 367        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 368        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 369        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 370        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 371        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 372        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 373        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 374        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 375        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 376        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 377        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 378        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 379        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 380        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 381        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 382        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 383        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 384        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 385        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 386        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 387        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 388        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 389        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 390        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 391        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 392        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 393        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 394        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 395        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 396        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 397        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 398        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 399        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 400        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 401        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 402        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 403        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 404        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 405        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 406        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 407        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 408        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 409        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 410        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 411        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 412        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 413        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 414        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 415        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 416        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 417        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 418        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 419        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 420        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 421        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 422        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 423        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 424        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 425        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 426        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 427        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 428        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 429        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 430        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 431        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 432        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 433        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 434        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 435        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 436        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 437        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 438        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 439        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 440        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 441        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 442        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 443        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 444        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 445        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 446        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 447        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 448        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 449        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 450        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 451        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 452        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 453        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 454        | the dog is a mammal          | mammal     | (empty)  | GET_W
+ 455        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 456        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 457        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 458        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 459        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 460        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 461        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 462        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 463        | the dog is a mammal          | the        | (empty)  | GET_W
+ 464        | the dog is a mammal          | the        | (empty)  | NEXT_W
+ 465        | the dog is a mammal          | the dog    | (empty)  | GET_W
+ 466        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+ 467        | the dog is a mammal          | the dog is | (empty)  | GET_W
+ 468        | the dog is a mammal          | the dog is | (empty)  | NEXT_W
+ 469        | the dog is a mammal          | the dog is | (empty)  | NULL_ACT
+ 470        | the dog is a mammal          | the dog is | (empty)  | NULL_ACT
+ 471        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 472        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 473        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 474        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 475        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 476        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 477        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 478        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 479        | the dog is a mammal          | a          | (empty)  | GET_W
+ 480        | the dog is a mammal          | a          | (empty)  | NEXT_W
+ 481        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+ 482        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+ 483        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 484        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 485        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 486        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 487        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 488        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 489        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 490        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 491        | the dog is a mammal          | dog        | (empty)  | GET_W
+ 492        | the dog is a mammal          | dog        | (empty)  | NEXT_W
+ 493        | the dog is a mammal          | dog is     | (empty)  | GET_W
+ 494        | the dog is a mammal          | dog is     | (empty)  | NEXT_W
+ 495        | the dog is a mammal          | dog is a   | (empty)  | GET_W
+ 496        | the dog is a mammal          | dog is a   | (empty)  | NEXT_W
+ 497        | the dog is a mammal          | dog is a   | (empty)  | NULL_ACT
+ 498        | the dog is a mammal          | dog is a   | (empty)  | NULL_ACT
+ 499        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 500        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 501        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 502        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 503        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 504        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 505        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 506        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 507        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 508        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 509        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 510        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 511        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 512        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 513        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 514        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 515        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 516        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 517        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 518        | the dog is a mammal          | the        | (empty)  | GET_W
+ 519        | the dog is a mammal          | the        | (empty)  | NEXT_W
+ 520        | the dog is a mammal          | the dog    | (empty)  | GET_W
+ 521        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+ 522        | the dog is a mammal          | the dog is | (empty)  | GET_W
+ 523        | the dog is a mammal          | the dog is | (empty)  | NEXT_W
+ 524        | the dog is a mammal          | the dog is | (empty)  | NULL_ACT
+ 525        | the dog is a mammal          | the dog is | (empty)  | NULL_ACT
+ 526        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 527        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 528        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 529        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 530        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 531        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 532        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 533        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 534        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 535        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 536        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 537        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 538        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 539        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 540        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 541        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 542        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 543        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 544        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 545        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 546        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 547        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 548        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 549        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 550        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 551        | the dog is a mammal          | a          | (empty)  | GET_W
+ 552        | the dog is a mammal          | a          | (empty)  | NEXT_W
+ 553        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+ 554        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+ 555        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 556        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 557        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 558        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 559        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 560        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 561        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 562        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 563        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 564        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 565        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 566        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 567        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 568        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 569        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 570        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 571        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 572        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 573        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 574        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 575        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 576        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 577        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 578        | the dog is a mammal          | the        | (empty)  | GET_W
+ 579        | the dog is a mammal          | the        | (empty)  | NEXT_W
+ 580        | the dog is a mammal          | the dog    | (empty)  | GET_W
+ 581        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+ 582        | the dog is a mammal          | the dog is | (empty)  | GET_W
+ 583        | the dog is a mammal          | the dog is | (empty)  | NEXT_W
+ 584        | the dog is a mammal          | the dog is a | (empty)  | GET_W
+ 585        | the dog is a mammal          | the dog is a | (empty)  | NEXT_W
+ 586        | the dog is a mammal          | the dog is a mammal | (empty)  | GET_W
+ 587        | the dog is a mammal          | the dog is a mammal | (empty)  | NEXT_W
+ 588        | the dog is a mammal          | the dog is a mammal | (empty)  | NULL_ACT
+ 589        | the dog is a mammal          | the dog is a mammal | (empty)  | NULL_ACT
+ 590        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 591        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 592        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 593        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 594        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 595        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 596        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 597        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 598        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 599        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 600        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 601        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 602        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 603        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 604        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 605        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 606        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 607        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 608        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 609        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 610        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 611        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 612        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 613        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 614        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 615        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 616        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 617        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 618        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 619        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 620        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 621        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 622        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 623        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 624        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 625        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 626        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 627        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 628        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 629        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 630        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 631        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 632        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 633        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 634        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 635        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 636        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 637        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 638        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 639        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 640        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 641        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 642        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 643        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 644        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 645        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 646        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 647        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 648        | the dog is a mammal          | a          | (empty)  | GET_W
+ 649        | the dog is a mammal          | a          | (empty)  | NEXT_W
+ 650        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+ 651        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+ 652        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 653        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 654        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 655        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 656        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 657        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 658        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 659        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 660        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 661        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 662        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 663        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 664        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 665        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 666        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 667        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 668        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 669        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 670        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 671        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 672        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 673        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 674        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 675        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 676        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 677        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 678        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 679        | the dog is a mammal          | is         | (empty)  | GET_W
+ 680        | the dog is a mammal          | is         | (empty)  | NEXT_W
+ 681        | the dog is a mammal          | is a       | (empty)  | GET_W
+ 682        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+ 683        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+ 684        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+ 685        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+ 686        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+ 687        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 688        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 689        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 690        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 691        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 692        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 693        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 694        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 695        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 696        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 697        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 698        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 699        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 700        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 701        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 702        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 703        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 704        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 705        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 706        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 707        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 708        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 709        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 710        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 711        | the dog is a mammal          | is         | (empty)  | GET_W
+ 712        | the dog is a mammal          | is         | (empty)  | NEXT_W
+ 713        | the dog is a mammal          | is         | (empty)  | NULL_ACT
+ 714        | the dog is a mammal          | is         | (empty)  | NULL_ACT
+ 715        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 716        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 717        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 718        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 719        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 720        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 721        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 722        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 723        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 724        | the dog is a mammal          | mammal     | (empty)  | GET_W
+ 725        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 726        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 727        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 728        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 729        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 730        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 731        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 732        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 733        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 734        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 735        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 736        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 737        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 738        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 739        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 740        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 741        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 742        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 743        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 744        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 745        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 746        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 747        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 748        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 749        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 750        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 751        | the dog is a mammal          | the        | (empty)  | GET_W
+ 752        | the dog is a mammal          | the        | (empty)  | NEXT_W
+ 753        | the dog is a mammal          | the dog    | (empty)  | GET_W
+ 754        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+ 755        | the dog is a mammal          | the dog is | (empty)  | GET_W
+ 756        | the dog is a mammal          | the dog is | (empty)  | NEXT_W
+ 757        | the dog is a mammal          | the dog is a | (empty)  | GET_W
+ 758        | the dog is a mammal          | the dog is a | (empty)  | NEXT_W
+ 759        | the dog is a mammal          | the dog is a mammal | (empty)  | GET_W
+ 760        | the dog is a mammal          | the dog is a mammal | (empty)  | NEXT_W
+ 761        | the dog is a mammal          | the dog is a mammal | (empty)  | NULL_ACT
+ 762        | the dog is a mammal          | the dog is a mammal | (empty)  | NULL_ACT
+ 763        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 764        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 765        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 766        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 767        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 768        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 769        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 770        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 771        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 772        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 773        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 774        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 775        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 776        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 777        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 778        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 779        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 780        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 781        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 782        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 783        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 784        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 785        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 786        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 787        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 788        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 789        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 790        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 791        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 792        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 793        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 794        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 795        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 796        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 797        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 798        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 799        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 800        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 801        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 802        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 803        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 804        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 805        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 806        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 807        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 808        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 809        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 810        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 811        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 812        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 813        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 814        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 815        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 816        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 817        | the dog is a mammal          | a          | (empty)  | GET_W
+ 818        | the dog is a mammal          | a          | (empty)  | NEXT_W
+ 819        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+ 820        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+ 821        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 822        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 823        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 824        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 825        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 826        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 827        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 828        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 829        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 830        | the dog is a mammal          | is         | (empty)  | GET_W
+ 831        | the dog is a mammal          | is         | (empty)  | NEXT_W
+ 832        | the dog is a mammal          | is a       | (empty)  | GET_W
+ 833        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+ 834        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+ 835        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+ 836        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+ 837        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+ 838        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 839        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 840        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 841        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 842        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 843        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 844        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 845        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 846        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 847        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 848        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 849        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 850        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 851        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 852        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 853        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 854        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 855        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 856        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 857        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 858        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 859        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 860        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 861        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 862        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 863        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 864        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 865        | the dog is a mammal          | mammal     | (empty)  | GET_W
+ 866        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 867        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 868        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 869        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 870        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 871        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 872        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 873        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 874        | the dog is a mammal          | the        | (empty)  | GET_W
+ 875        | the dog is a mammal          | the        | (empty)  | NEXT_W
+ 876        | the dog is a mammal          | the dog    | (empty)  | GET_W
+ 877        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+ 878        | the dog is a mammal          | the dog    | (empty)  | NULL_ACT
+ 879        | the dog is a mammal          | the dog    | (empty)  | NULL_ACT
+ 880        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 881        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 882        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 883        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 884        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 885        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 886        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 887        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 888        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 889        | the dog is a mammal          | mammal     | (empty)  | GET_W
+ 890        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 891        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 892        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 893        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 894        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 895        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 896        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 897        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 898        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 899        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 900        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 901        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 902        | the dog is a mammal          | mammal     | (empty)  | GET_W
+ 903        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 904        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 905        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 906        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 907        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 908        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 909        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 910        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 911        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 912        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 913        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 914        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 915        | the dog is a mammal          | mammal     | (empty)  | GET_W
+ 916        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 917        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 918        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 919        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 920        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 921        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 922        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 923        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 924        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 925        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 926        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 927        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 928        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 929        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 930        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 931        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 932        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 933        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 934        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 935        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 936        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 937        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 938        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 939        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 940        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 941        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 942        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 943        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 944        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 945        | the dog is a mammal          | a          | (empty)  | GET_W
+ 946        | the dog is a mammal          | a          | (empty)  | NEXT_W
+ 947        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+ 948        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+ 949        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 950        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 951        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 952        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 953        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 954        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 955        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 956        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 957        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 958        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 959        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 960        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 961        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 962        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 963        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 964        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 965        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+ 966        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+ 967        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 968        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+ 969        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 970        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 971        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 972        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 973        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 974        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 975        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 976        | the dog is a mammal          | is         | (empty)  | GET_W
+ 977        | the dog is a mammal          | is         | (empty)  | NEXT_W
+ 978        | the dog is a mammal          | is a       | (empty)  | GET_W
+ 979        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+ 980        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+ 981        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+ 982        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+ 983        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+ 984        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 985        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 986        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+ 987        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 988        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 989        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 990        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+ 991        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+ 992        | the dog is a mammal          | a          | (empty)  | GET_W
+ 993        | the dog is a mammal          | a          | (empty)  | NEXT_W
+ 994        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+ 995        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+ 996        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 997        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+ 998        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+ 999        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1000        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1001        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1002        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1003        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1004        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1005        | the dog is a mammal          | is         | (empty)  | GET_W
+1006        | the dog is a mammal          | is         | (empty)  | NEXT_W
+1007        | the dog is a mammal          | is a       | (empty)  | GET_W
+1008        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+1009        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+1010        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+1011        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1012        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1013        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1014        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1015        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1016        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1017        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1018        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1019        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1020        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1021        | the dog is a mammal          | a          | (empty)  | GET_W
+1022        | the dog is a mammal          | a          | (empty)  | NEXT_W
+1023        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+1024        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+1025        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1026        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1027        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1028        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1029        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1030        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1031        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1032        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1033        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1034        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1035        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1036        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1037        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1038        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1039        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1040        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1041        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1042        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1043        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1044        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1045        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1046        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1047        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1048        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1049        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1050        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1051        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1052        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1053        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1054        | the dog is a mammal          | mammal     | (empty)  | GET_W
+1055        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1056        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1057        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1058        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1059        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1060        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1061        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1062        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1063        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1064        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1065        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1066        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1067        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1068        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1069        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1070        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1071        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1072        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1073        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1074        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1075        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1076        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1077        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1078        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1079        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1080        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1081        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1082        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1083        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1084        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1085        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1086        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1087        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1088        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1089        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1090        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1091        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1092        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1093        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1094        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1095        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1096        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1097        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1098        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1099        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1100        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1101        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1102        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1103        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1104        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1105        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1106        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1107        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1108        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1109        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1110        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1111        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1112        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1113        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1114        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1115        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1116        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1117        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1118        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1119        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1120        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1121        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1122        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1123        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1124        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1125        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1126        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1127        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1128        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1129        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1130        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1131        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1132        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1133        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1134        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1135        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1136        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1137        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1138        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1139        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1140        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1141        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1142        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1143        | the dog is a mammal          | dog        | (empty)  | GET_W
+1144        | the dog is a mammal          | dog        | (empty)  | NEXT_W
+1145        | the dog is a mammal          | dog is     | (empty)  | GET_W
+1146        | the dog is a mammal          | dog is     | (empty)  | NEXT_W
+1147        | the dog is a mammal          | dog is     | (empty)  | NULL_ACT
+1148        | the dog is a mammal          | dog is     | (empty)  | NULL_ACT
+1149        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1150        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1151        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1152        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1153        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1154        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1155        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1156        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1157        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1158        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1159        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1160        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1161        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1162        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1163        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1164        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1165        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1166        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1167        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1168        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1169        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1170        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1171        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1172        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1173        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1174        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1175        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1176        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1177        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1178        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1179        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1180        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1181        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1182        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1183        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1184        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1185        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1186        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1187        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1188        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1189        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1190        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1191        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1192        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1193        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1194        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1195        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1196        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1197        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1198        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1199        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1200        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1201        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1202        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1203        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1204        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1205        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1206        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1207        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1208        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1209        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1210        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1211        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1212        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1213        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1214        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1215        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1216        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1217        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1218        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1219        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1220        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1221        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1222        | the dog is a mammal          | a          | (empty)  | GET_W
+1223        | the dog is a mammal          | a          | (empty)  | NEXT_W
+1224        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+1225        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+1226        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1227        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1228        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1229        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1230        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1231        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1232        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1233        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1234        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1235        | the dog is a mammal          | is         | (empty)  | GET_W
+1236        | the dog is a mammal          | is         | (empty)  | NEXT_W
+1237        | the dog is a mammal          | is a       | (empty)  | GET_W
+1238        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+1239        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+1240        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+1241        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1242        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1243        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1244        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1245        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1246        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1247        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1248        | the dog is a mammal          | the        | (empty)  | GET_W
+1249        | the dog is a mammal          | the        | (empty)  | NEXT_W
+1250        | the dog is a mammal          | the dog    | (empty)  | GET_W
+1251        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+1252        | the dog is a mammal          | the dog is | (empty)  | GET_W
+1253        | the dog is a mammal          | the dog is | (empty)  | NEXT_W
+1254        | the dog is a mammal          | the dog is a | (empty)  | GET_W
+1255        | the dog is a mammal          | the dog is a | (empty)  | NEXT_W
+1256        | the dog is a mammal          | the dog is a | (empty)  | NULL_ACT
+1257        | the dog is a mammal          | the dog is a | (empty)  | NULL_ACT
+1258        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1259        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1260        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1261        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1262        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1263        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1264        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1265        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1266        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1267        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1268        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1269        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1270        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1271        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1272        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1273        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1274        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1275        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1276        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1277        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1278        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1279        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1280        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1281        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1282        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1283        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1284        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1285        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1286        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1287        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1288        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1289        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1290        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1291        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1292        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1293        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1294        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1295        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1296        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1297        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1298        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1299        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1300        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1301        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1302        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1303        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1304        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1305        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1306        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1307        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1308        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1309        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1310        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1311        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1312        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1313        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1314        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1315        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1316        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1317        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1318        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1319        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1320        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1321        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1322        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1323        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1324        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1325        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1326        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1327        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1328        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1329        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1330        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1331        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1332        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1333        | the dog is a mammal          | mammal     | (empty)  | GET_W
+1334        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1335        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1336        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1337        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1338        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1339        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1340        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1341        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1342        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1343        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1344        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1345        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1346        | the dog is a mammal          | mammal     | (empty)  | GET_W
+1347        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1348        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1349        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1350        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1351        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1352        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1353        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1354        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1355        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1356        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1357        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1358        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1359        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1360        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1361        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1362        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1363        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1364        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1365        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1366        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1367        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1368        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1369        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1370        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1371        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1372        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1373        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1374        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1375        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1376        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1377        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1378        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1379        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1380        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1381        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1382        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1383        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1384        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1385        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1386        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1387        | the dog is a mammal          | is         | (empty)  | GET_W
+1388        | the dog is a mammal          | is         | (empty)  | NEXT_W
+1389        | the dog is a mammal          | is a       | (empty)  | GET_W
+1390        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+1391        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+1392        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+1393        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1394        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1395        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1396        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1397        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1398        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1399        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1400        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1401        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1402        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1403        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1404        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1405        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1406        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1407        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1408        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1409        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1410        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1411        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1412        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1413        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1414        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1415        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1416        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1417        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1418        | the dog is a mammal          | the        | (empty)  | GET_W
+1419        | the dog is a mammal          | the        | (empty)  | NEXT_W
+1420        | the dog is a mammal          | the        | (empty)  | NULL_ACT
+1421        | the dog is a mammal          | the        | (empty)  | NULL_ACT
+1422        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1423        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1424        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1425        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1426        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1427        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1428        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1429        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1430        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1431        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1432        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1433        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1434        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1435        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1436        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1437        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1438        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1439        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1440        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1441        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1442        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1443        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1444        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1445        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1446        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1447        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1448        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1449        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1450        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1451        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1452        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1453        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1454        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1455        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1456        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1457        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1458        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1459        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1460        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1461        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1462        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1463        | the dog is a mammal          | mammal     | (empty)  | GET_W
+1464        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1465        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1466        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1467        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1468        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1469        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1470        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1471        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1472        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1473        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1474        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1475        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1476        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1477        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1478        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1479        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1480        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1481        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1482        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1483        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1484        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1485        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1486        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1487        | the dog is a mammal          | dog        | (empty)  | GET_W
+1488        | the dog is a mammal          | dog        | (empty)  | NEXT_W
+1489        | the dog is a mammal          | dog is     | (empty)  | GET_W
+1490        | the dog is a mammal          | dog is     | (empty)  | NEXT_W
+1491        | the dog is a mammal          | dog is     | (empty)  | NULL_ACT
+1492        | the dog is a mammal          | dog is     | (empty)  | NULL_ACT
+1493        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1494        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1495        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1496        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1497        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1498        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1499        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1500        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1501        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1502        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1503        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1504        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1505        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1506        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1507        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1508        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1509        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1510        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1511        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1512        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1513        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1514        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1515        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1516        | the dog is a mammal          | the        | (empty)  | GET_W
+1517        | the dog is a mammal          | the        | (empty)  | NEXT_W
+1518        | the dog is a mammal          | the dog    | (empty)  | GET_W
+1519        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+1520        | the dog is a mammal          | the dog is | (empty)  | GET_W
+1521        | the dog is a mammal          | the dog is | (empty)  | NEXT_W
+1522        | the dog is a mammal          | the dog is | (empty)  | NULL_ACT
+1523        | the dog is a mammal          | the dog is | (empty)  | NULL_ACT
+1524        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1525        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1526        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1527        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1528        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1529        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1530        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1531        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1532        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1533        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1534        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1535        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1536        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1537        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1538        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1539        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1540        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1541        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1542        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1543        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1544        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1545        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1546        | the dog is a mammal          | is         | (empty)  | GET_W
+1547        | the dog is a mammal          | is         | (empty)  | NEXT_W
+1548        | the dog is a mammal          | is a       | (empty)  | GET_W
+1549        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+1550        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+1551        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+1552        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1553        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1554        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1555        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1556        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1557        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1558        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1559        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1560        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1561        | the dog is a mammal          | is         | (empty)  | GET_W
+1562        | the dog is a mammal          | is         | (empty)  | NEXT_W
+1563        | the dog is a mammal          | is a       | (empty)  | GET_W
+1564        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+1565        | the dog is a mammal          | is a       | (empty)  | NULL_ACT
+1566        | the dog is a mammal          | is a       | (empty)  | NULL_ACT
+1567        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1568        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1569        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1570        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1571        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1572        | the dog is a mammal          | the        | (empty)  | GET_W
+1573        | the dog is a mammal          | the        | (empty)  | NEXT_W
+1574        | the dog is a mammal          | the        | (empty)  | NULL_ACT
+1575        | the dog is a mammal          | the        | (empty)  | NULL_ACT
+1576        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1577        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1578        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1579        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1580        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1581        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1582        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1583        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1584        | the dog is a mammal          | a          | (empty)  | GET_W
+1585        | the dog is a mammal          | a          | (empty)  | NEXT_W
+1586        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+1587        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+1588        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1589        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1590        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1591        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1592        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1593        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1594        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1595        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1596        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1597        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1598        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1599        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1600        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1601        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1602        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1603        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1604        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1605        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1606        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1607        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1608        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1609        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1610        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1611        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1612        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1613        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1614        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1615        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1616        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1617        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1618        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1619        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1620        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1621        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1622        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1623        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1624        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1625        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1626        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1627        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1628        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1629        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1630        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1631        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1632        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1633        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1634        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1635        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1636        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1637        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1638        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1639        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1640        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1641        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1642        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1643        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1644        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1645        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1646        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1647        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1648        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1649        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1650        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1651        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1652        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1653        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1654        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1655        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1656        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1657        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1658        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1659        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1660        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1661        | the dog is a mammal          | is         | (empty)  | GET_W
+1662        | the dog is a mammal          | is         | (empty)  | NEXT_W
+1663        | the dog is a mammal          | is a       | (empty)  | GET_W
+1664        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+1665        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+1666        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+1667        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1668        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1669        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1670        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1671        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1672        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1673        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1674        | the dog is a mammal          | the        | (empty)  | GET_W
+1675        | the dog is a mammal          | the        | (empty)  | NEXT_W
+1676        | the dog is a mammal          | the dog    | (empty)  | GET_W
+1677        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+1678        | the dog is a mammal          | the dog    | (empty)  | NULL_ACT
+1679        | the dog is a mammal          | the dog    | (empty)  | NULL_ACT
+1680        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1681        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1682        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1683        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1684        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1685        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1686        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1687        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1688        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1689        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1690        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1691        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1692        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1693        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1694        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1695        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1696        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1697        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1698        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1699        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1700        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1701        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1702        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1703        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1704        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1705        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1706        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1707        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1708        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1709        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1710        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1711        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1712        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1713        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1714        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1715        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1716        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1717        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1718        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1719        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1720        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1721        | the dog is a mammal          | mammal     | (empty)  | GET_W
+1722        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1723        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1724        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1725        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1726        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1727        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1728        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1729        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1730        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1731        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1732        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1733        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1734        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1735        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1736        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1737        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1738        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1739        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1740        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1741        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1742        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1743        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1744        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1745        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1746        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1747        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1748        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1749        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1750        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1751        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1752        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1753        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1754        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1755        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1756        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1757        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1758        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1759        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1760        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1761        | the dog is a mammal          | a          | (empty)  | GET_W
+1762        | the dog is a mammal          | a          | (empty)  | NEXT_W
+1763        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+1764        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+1765        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1766        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1767        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1768        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1769        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1770        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1771        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1772        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1773        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1774        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1775        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1776        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1777        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1778        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1779        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1780        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1781        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1782        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1783        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1784        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1785        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1786        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1787        | the dog is a mammal          | the        | (empty)  | GET_W
+1788        | the dog is a mammal          | the        | (empty)  | NEXT_W
+1789        | the dog is a mammal          | the dog    | (empty)  | GET_W
+1790        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+1791        | the dog is a mammal          | the dog is | (empty)  | GET_W
+1792        | the dog is a mammal          | the dog is | (empty)  | NEXT_W
+1793        | the dog is a mammal          | the dog is a | (empty)  | GET_W
+1794        | the dog is a mammal          | the dog is a | (empty)  | NEXT_W
+1795        | the dog is a mammal          | the dog is a mammal | (empty)  | GET_W
+1796        | the dog is a mammal          | the dog is a mammal | (empty)  | NEXT_W
+1797        | the dog is a mammal          | the dog is a mammal | (empty)  | NULL_ACT
+1798        | the dog is a mammal          | the dog is a mammal | (empty)  | NULL_ACT
+1799        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1800        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1801        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1802        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1803        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1804        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1805        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1806        | the dog is a mammal          | is         | (empty)  | GET_W
+1807        | the dog is a mammal          | is         | (empty)  | NEXT_W
+1808        | the dog is a mammal          | is a       | (empty)  | GET_W
+1809        | the dog is a mammal          | is a       | (empty)  | NEXT_W
+1810        | the dog is a mammal          | is a mammal | (empty)  | GET_W
+1811        | the dog is a mammal          | is a mammal | (empty)  | NEXT_W
+1812        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1813        | the dog is a mammal          | is a mammal | (empty)  | NULL_ACT
+1814        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1815        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1816        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1817        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1818        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1819        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1820        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1821        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1822        | the dog is a mammal          | a          | (empty)  | GET_W
+1823        | the dog is a mammal          | a          | (empty)  | NEXT_W
+1824        | the dog is a mammal          | a mammal   | (empty)  | GET_W
+1825        | the dog is a mammal          | a mammal   | (empty)  | NEXT_W
+1826        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1827        | the dog is a mammal          | a mammal   | (empty)  | NULL_ACT
+1828        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1829        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1830        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1831        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1832        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1833        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1834        | the dog is a mammal          | dog        | (empty)  | GET_W
+1835        | the dog is a mammal          | dog        | (empty)  | NEXT_W
+1836        | the dog is a mammal          | dog is     | (empty)  | GET_W
+1837        | the dog is a mammal          | dog is     | (empty)  | NEXT_W
+1838        | the dog is a mammal          | dog is a   | (empty)  | GET_W
+1839        | the dog is a mammal          | dog is a   | (empty)  | NEXT_W
+1840        | the dog is a mammal          | dog is a mammal | (empty)  | GET_W
+1841        | the dog is a mammal          | dog is a mammal | (empty)  | NEXT_W
+1842        | the dog is a mammal          | dog is a mammal | (empty)  | NULL_ACT
+1843        | the dog is a mammal          | dog is a mammal | (empty)  | NULL_ACT
+1844        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1845        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1846        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1847        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1848        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1849        | the dog is a mammal          | the        | (empty)  | GET_W
+1850        | the dog is a mammal          | the        | (empty)  | NEXT_W
+1851        | the dog is a mammal          | the dog    | (empty)  | GET_W
+1852        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+1853        | the dog is a mammal          | the dog is | (empty)  | GET_W
+1854        | the dog is a mammal          | the dog is | (empty)  | NEXT_W
+1855        | the dog is a mammal          | the dog is a | (empty)  | GET_W
+1856        | the dog is a mammal          | the dog is a | (empty)  | NEXT_W
+1857        | the dog is a mammal          | the dog is a | (empty)  | NULL_ACT
+1858        | the dog is a mammal          | the dog is a | (empty)  | NULL_ACT
+1859        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1860        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1861        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1862        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1863        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1864        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1865        | the dog is a mammal          | dog        | (empty)  | GET_W
+1866        | the dog is a mammal          | dog        | (empty)  | NEXT_W
+1867        | the dog is a mammal          | dog is     | (empty)  | GET_W
+1868        | the dog is a mammal          | dog is     | (empty)  | NEXT_W
+1869        | the dog is a mammal          | dog is     | (empty)  | NULL_ACT
+1870        | the dog is a mammal          | dog is     | (empty)  | NULL_ACT
+1871        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1872        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1873        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1874        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1875        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1876        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1877        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1878        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1879        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1880        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1881        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1882        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1883        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1884        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1885        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1886        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1887        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1888        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1889        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1890        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1891        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1892        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1893        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1894        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1895        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1896        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1897        | the dog is a mammal          | mammal     | (empty)  | GET_W
+1898        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1899        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1900        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1901        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1902        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1903        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1904        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1905        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1906        | the dog is a mammal          | the        | (empty)  | GET_W
+1907        | the dog is a mammal          | the        | (empty)  | NEXT_W
+1908        | the dog is a mammal          | the dog    | (empty)  | GET_W
+1909        | the dog is a mammal          | the dog    | (empty)  | NEXT_W
+1910        | the dog is a mammal          | the dog    | (empty)  | NULL_ACT
+1911        | the dog is a mammal          | the dog    | (empty)  | NULL_ACT
+1912        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1913        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1914        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1915        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1916        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1917        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1918        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1919        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1920        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1921        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1922        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1923        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1924        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1925        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1926        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1927        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1928        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1929        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1930        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1931        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1932        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1933        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1934        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1935        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1936        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1937        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1938        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1939        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1940        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1941        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1942        | the dog is a mammal          | (empty)    | (empty)  | GET_W
+1943        | the dog is a mammal          | (empty)    | (empty)  | NEXT_W
+1944        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1945        | the dog is a mammal          | (empty)    | (empty)  | NULL_ACT
+1946        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1947        | the dog is a mammal          | mammal     | (empty)  | NULL_ACT
+1948        | the dog is a mammal          | mammal     | (empty)  | W_FROM_WK
+1949        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1950        | the dog is a mammal          | mammal     | (empty)  | NEXT_W
+1951        | the dog is a mammal          | (empty)    | (empty)  | FLUSH_WG
+1952        | the dog is a mammal          | dog        | (empty)  | GET_W
+1953        | the dog is a mammal          | dog        | (empty)  | NEXT_W
+1954        | the dog is a mammal          | dog        | (empty)  | NULL_ACT

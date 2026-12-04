@@ -1,0 +1,53 @@
+   # StActI | WkPhB                        | WGB        | OutPhB   | action
+     >>> tell me a mammal
+     >>> Operating mode changed to: null_mode
+     >>> Operating mode changed to: acquire
+   1        | (empty)                      | (empty)    | (empty)  | NULL_ACT
+   2        | (empty)                      | (empty)    | (empty)  | NULL_ACT
+   3        | (empty)                      | (empty)    | (empty)  | NULL_ACT
+   4        | (empty)                      | (empty)    | (empty)  | NULL_ACT
+   5        | (empty)                      | (empty)    | (empty)  | NULL_ACT
+   6        | (empty)                      | (empty)    | (empty)  | W_FROM_WK
+   7        | (empty)                      | (empty)    | (empty)  | FLUSH_WG
+   8        | (empty)                      | (empty)    | (empty)  | FLUSH_WG
+     >>> Operating mode changed to: associate
+   9        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  10        | tell me a mammal             | (empty)    | (empty)  | W_FROM_WK
+  11        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  12        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG
+  13        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  14        | tell me a mammal             | tell       | (empty)  | NULL_ACT
+  15        | tell me a mammal             | tell       | (empty)  | NULL_ACT
+  16        | tell me a mammal             | tell me    | (empty)  | NULL_ACT
+  17        | tell me a mammal             | tell me    | (empty)  | NULL_ACT
+  18        | tell me a mammal             | tell me a  | (empty)  | NULL_ACT
+  19        | tell me a mammal             | tell me a  | (empty)  | W_FROM_WK
+  20        | tell me a mammal             | tell me a  | (empty)  | NULL_ACT
+  21        | tell me a mammal             | tell me a  | (empty)  | NULL_ACT
+  22        | tell me a mammal             | tell me a  | (empty)  | FLUSH_WG
+  23        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  24        | tell me a mammal             | me         | (empty)  | NULL_ACT
+  25        | tell me a mammal             | me         | (empty)  | NULL_ACT
+  26        | tell me a mammal             | me a       | (empty)  | NULL_ACT
+  27        | tell me a mammal             | me a       | (empty)  | NULL_ACT
+  28        | tell me a mammal             | me a mammal | (empty)  | NULL_ACT
+  29        | tell me a mammal             | me a mammal | (empty)  | W_FROM_WK
+  30        | tell me a mammal             | me a mammal | (empty)  | NULL_ACT
+  31        | tell me a mammal             | me a mammal | (empty)  | NULL_ACT
+  32        | tell me a mammal             | me a mammal | (empty)  | NULL_ACT
+  33        | tell me a mammal             | me a mammal | (empty)  | FLUSH_WG
+  34        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  35        | tell me a mammal             | a          | (empty)  | NULL_ACT
+  36        | tell me a mammal             | a          | (empty)  | NULL_ACT
+  37        | tell me a mammal             | a mammal   | (empty)  | NULL_ACT
+  38        | tell me a mammal             | a mammal   | (empty)  | W_FROM_WK
+  39        | tell me a mammal             | a mammal   | (empty)  | NULL_ACT
+  40        | tell me a mammal             | a mammal   | (empty)  | NULL_ACT
+  41        | tell me a mammal             | a mammal   | (empty)  | NULL_ACT
+  42        | tell me a mammal             | a mammal   | (empty)  | NULL_ACT
+  43        | tell me a mammal             | a mammal   | (empty)  | FLUSH_WG
+  44        | tell me a mammal             | (empty)    | (empty)  | NULL_ACT
+  45        | tell me a mammal             | mammal     | (empty)  | NULL_ACT
+  46        | tell me a mammal             | mammal     | (empty)  | W_FROM_WK
+  47        | tell me a mammal             | mammal     | (empty)  | FLUSH_WG
+  48        | tell me a mammal             | (empty)    | (empty)  | FLUSH_WG

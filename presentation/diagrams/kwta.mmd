@@ -1,0 +1,5 @@
+flowchart LR
+  S["Test state S<br/>(~90 sub-networks,<br/>weights W_m)"] -- "y_i = U − d_W(S_i, S)" --> E["ElActfSt<br/>dynamic bias → exactly K winners<br/>= K nearest stored states"]
+  E -- "each winner votes +1 / −1" --> A["ElAct<br/>1-WTA → majority action"]
+  A --> G["gatekeepers → mental action executed"]
+  E -. "DB (dynamic bias) = how far<br/>the nearest neighbours are" .-> B["exploitation keeps the<br/>retrieval with lowest DB"]

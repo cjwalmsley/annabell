@@ -1,0 +1,7 @@
+flowchart TB
+  main["annabell_main.cc<br/>main → Interface loop"] --> cmd["Command.cc<br/>parse .wg .ph .rw .x / sentences"]
+  cmd --> drv["mode drivers (Command.cc)<br/>GetInputPhrase · BuildAs · TargetExploration<br/>Reward · Exploitation"]
+  drv --> ann["Annabell.cc · modes.cc<br/>…Arch(): build SSMs and links<br/>…Update(): per-step update order"]
+  ann --> ssm["ssm.cc · fssm.cc<br/>nr · ssm · ssm_as<br/>Activ · Out · WTA · KWTA · Hbbn"]
+  drv --> mon["Monitor.cc<br/>.monitor printing"]
+  ssm --> par["ssm_omp.cc · ssm_cuda.cu<br/>parallel sparse activation"]

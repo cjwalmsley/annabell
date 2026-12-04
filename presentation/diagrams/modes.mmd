@@ -1,0 +1,4 @@
+flowchart LR
+  S(("sentence")) --> A["1 · Acquisition"] --> B["2 · Association"] --> I(("idle"))
+  I -- ".wg / .ph target" --> E["3 · Exploration"] -- ".rw" --> R["4 · Reward"] --> I
+  I -- ".x / .xr" --> X["5 · Exploitation"] -- "answer" --> I

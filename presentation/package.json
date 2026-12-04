@@ -1,0 +1,9 @@
+{
+  "name": "annabell-lecture",
+  "private": true,
+  "description": "Build dependencies for the ANNABELL lecture handout (math rendering)",
+  "dependencies": {
+    "katex": "^0.16.11",
+    "marked-katex-extension": "^5.1.0"
+  }
+}
