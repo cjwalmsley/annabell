@@ -3,4 +3,5 @@ vagrant/
 README_FILES/database_check
 README_FILES/answer_time
 README_FILES/optimization
-crossvalidation/
+/crossvalidation/*
+!/crossvalidation/round1/
